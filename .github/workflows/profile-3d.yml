@@ -1,4 +1,4 @@
-name: Generate 3D contribution graph
+name: Generate 3D Contribution Graph
 
 on:
   workflow_dispatch:
@@ -11,18 +11,24 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
+
     steps:
-      - name: Generate 3D contribution graph
+      # Step 1: Download repository
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # Step 2: Generate 3D contribution graph
+      - name: Generate 3D graph
         uses: yoshi389111/github-profile-3d-contrib@latest
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: Ajith-1809
 
+      # Step 3: Commit generated files
       - name: Commit generated artwork
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git diff --cached --quiet || git commit -m "chore: update 3D contribution graph"
+          git diff --cached --quiet || git commit -m "Update 3D contribution graph"
           git push
-          
