@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="170" viewBox="0 0 1100 170">
+<defs><linearGradient id="gold"><stop stop-color="#8e6b36"/><stop offset=".5" stop-color="#f1d28b"/><stop offset="1" stop-color="#9c773e"/></linearGradient></defs>
+<rect x="4" y="4" width="1092" height="162" rx="22" fill="#0b1423" stroke="#8d754b"/>
+<path d="M30 132L105 35h150l-75 97z" fill="#173b4a" stroke="#36d6cf" opacity=".8"/>
+<path d="M180 132l75-97h150l-75 97z" fill="#1d293b" stroke="#d6b36b" opacity=".8"/>
+<path d="M330 132l75-97h150l-75 97z" fill="#132c38" stroke="#36d6cf" opacity=".8"/>
+<text x="620" y="72" font-family="Arial" font-size="25" font-weight="bold" fill="url(#gold)" letter-spacing="3">DESIGN. ENGINEER. DELIVER.</text>
+<text x="620" y="108" font-family="Arial" font-size="17" fill="#c4d1df">From polished interfaces to dependable backend systems.</text>
+</svg>

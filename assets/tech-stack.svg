@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="490" viewBox="0 0 1100 490">
+<rect width="1100" height="490" rx="24" fill="#080f1c"/>
+<text x="35" y="42" font-family="Arial" font-size="17" font-weight="bold" letter-spacing="4" fill="#d6b36b">FRONTEND</text>
+<rect x="35" y="62" width="155" height="86" rx="14" fill="#111e30" stroke="#294158"/>
+<rect x="47" y="75" width="48" height="48" rx="11" fill="#61DAFB"/>
+<text x="71" y="106" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#07111d">R</text>
+<text x="105" y="103" font-family="Arial" font-size="12" font-weight="bold" fill="#f1f5f9">REACT</text>
+<rect x="210" y="62" width="155" height="86" rx="14" fill="#111e30" stroke="#294158"/>
+<rect x="222" y="75" width="48" height="48" rx="11" fill="#F7DF1E"/>
+<text x="246" y="106" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#07111d">JS</text>
+<text x="280" y="103" font-family="Arial" font-size="12" font-weight="bold" fill="#f1f5f9">JAVASCRIPT</text>
+<rect x="385" y="62" width="155" height="86" rx="14" fill="#111e30" stroke="#294158"/>
+<rect x="397" y="75" width="48" height="48" rx="11" fill="#E34F26"/>
+<text x="421" y="106" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#07111d">5</text>
+<text x="455" y="103" font-family="Arial" font-size="12" font-weight="bold" fill="#f1f5f9">HTML5</text>
+<rect x="560" y="62" width="155" height="86" rx="14" fill="#111e30" stroke="#294158"/>
+<rect x="572" y="75" width="48" height="48" rx="11" fill="#1572B6"/>
+<text x="596" y="106" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#07111d">3</text>
+<text x="630" y="103" font-family="Arial" font-size="12" font-weight="bold" fill="#f1f5f9">CSS3</text>
+<rect x="735" y="62" width="155" height="86" rx="14" fill="#111e30" stroke="#294158"/>
+<rect x="747" y="75" width="48" height="48" rx="11" fill="#38BDF8"/>
+<text x="771" y="106" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#07111d">TW</text>
+<text x="805" y="103" font-family="Arial" font-size="12" font-weight="bold" fill="#f1f5f9">TAILWIND</text>
+<rect x="910" y="62" width="155" height="86" rx="14" fill="#111e30" stroke="#294158"/>
+<rect x="922" y="75" width="48" height="48" rx="11" fill="#646CFF"/>
+<text x="946" y="106" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#07111d">V</text>
+<text x="980" y="103" font-family="Arial" font-size="12" font-weight="bold" fill="#f1f5f9">VITE</text>
+<text x="35" y="197" font-family="Arial" font-size="17" font-weight="bold" letter-spacing="4" fill="#d6b36b">BACKEND</text>
+<rect x="35" y="217" width="155" height="86" rx="14" fill="#111e30" stroke="#294158"/>
+<rect x="47" y="230" width="48" height="48" rx="11" fill="#ED8B00"/>
+<text x="71" y="261" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#07111d">J</text>
+<text x="105" y="258" font-family="Arial" font-size="12" font-weight="bold" fill="#f1f5f9">JAVA</text>
+<rect x="210" y="217" width="155" height="86" rx="14" fill="#111e30" stroke="#294158"/>
+<rect x="222" y="230" width="48" height="48" rx="11" fill="#6DB33F"/>
+<text x="246" y="261" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#07111d">S</text>
+<text x="280" y="258" font-family="Arial" font-size="12" font-weight="bold" fill="#f1f5f9">SPRING BOOT</text>
+<rect x="385" y="217" width="155" height="86" rx="14" fill="#111e30" stroke="#294158"/>
+<rect x="397" y="230" width="48" height="48" rx="11" fill="#339933"/>
+<text x="421" y="261" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#07111d">N</text>
+<text x="455" y="258" font-family="Arial" font-size="12" font-weight="bold" fill="#f1f5f9">NODE.JS</text>
+<rect x="560" y="217" width="155" height="86" rx="14" fill="#111e30" stroke="#294158"/>
+<rect x="572" y="230" width="48" height="48" rx="11" fill="#FFFFFF"/>
+<text x="596" y="261" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#07111d">EX</text>
+<text x="630" y="258" font-family="Arial" font-size="12" font-weight="bold" fill="#f1f5f9">EXPRESS</text>
+<rect x="735" y="217" width="155" height="86" rx="14" fill="#111e30" stroke="#294158"/>
+<rect x="747" y="230" width="48" height="48" rx="11" fill="#D6B36B"/>
+<text x="771" y="261" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#07111d">API</text>
+<text x="805" y="258" font-family="Arial" font-size="12" font-weight="bold" fill="#f1f5f9">REST API</text>
+<text x="35" y="352" font-family="Arial" font-size="17" font-weight="bold" letter-spacing="4" fill="#d6b36b">DATA & TOOLS</text>
+<rect x="35" y="372" width="155" height="86" rx="14" fill="#111e30" stroke="#294158"/>
+<rect x="47" y="385" width="48" height="48" rx="11" fill="#4479A1"/>
+<text x="71" y="416" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#07111d">SQL</text>
+<text x="105" y="413" font-family="Arial" font-size="12" font-weight="bold" fill="#f1f5f9">MYSQL</text>
+<rect x="210" y="372" width="155" height="86" rx="14" fill="#111e30" stroke="#294158"/>
+<rect x="222" y="385" width="48" height="48" rx="11" fill="#47A248"/>
+<text x="246" y="416" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#07111d">M</text>
+<text x="280" y="413" font-family="Arial" font-size="12" font-weight="bold" fill="#f1f5f9">MONGODB</text>
+<rect x="385" y="372" width="155" height="86" rx="14" fill="#111e30" stroke="#294158"/>
+<rect x="397" y="385" width="48" height="48" rx="11" fill="#FFCA28"/>
+<text x="421" y="416" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#07111d">F</text>
+<text x="455" y="413" font-family="Arial" font-size="12" font-weight="bold" fill="#f1f5f9">FIREBASE</text>
+<rect x="560" y="372" width="155" height="86" rx="14" fill="#111e30" stroke="#294158"/>
+<rect x="572" y="385" width="48" height="48" rx="11" fill="#3ECF8E"/>
+<text x="596" y="416" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#07111d">SB</text>
+<text x="630" y="413" font-family="Arial" font-size="12" font-weight="bold" fill="#f1f5f9">SUPABASE</text>
+<rect x="735" y="372" width="155" height="86" rx="14" fill="#111e30" stroke="#294158"/>
+<rect x="747" y="385" width="48" height="48" rx="11" fill="#F05032"/>
+<text x="771" y="416" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#07111d">G</text>
+<text x="805" y="413" font-family="Arial" font-size="12" font-weight="bold" fill="#f1f5f9">GIT</text>
+<rect x="910" y="372" width="155" height="86" rx="14" fill="#111e30" stroke="#294158"/>
+<rect x="922" y="385" width="48" height="48" rx="11" fill="#FF6C37"/>
+<text x="946" y="416" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#07111d">P</text>
+<text x="980" y="413" font-family="Arial" font-size="12" font-weight="bold" fill="#f1f5f9">POSTMAN</text>
+</svg>
